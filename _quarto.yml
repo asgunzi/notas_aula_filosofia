@@ -1,0 +1,39 @@
+project:
+  type: website
+  output-dir: docs
+  lib-dir: quarto-libs
+  resources:
+    - images/
+
+website:
+  title: Notas Aula - Filosofia
+  favicon: images/pena-infinito-favicon-final.ico
+  sidebar:
+    style: "floating"
+    background: "#112240"
+    foreground: "#e8f0fe"
+    contents:
+        - href: index.qmd
+          text: Home
+        - section: "Nietzsche"
+          contents:
+            - href: Nietzsche_Martelo.qmd
+            - href: Nietzsche_Zaratustra.qmd
+            - href: Nietzsche_Crepusculo.qmd
+
+
+  navbar:
+    background: dark
+    left:
+      - href: index.qmd
+        text: Início
+      - href: sobre.qmd
+        text: Sobre
+
+lang: pt-BR
+
+format:
+  html:
+    css: styles.css
+    toc: true
+    smooth-scroll: true
