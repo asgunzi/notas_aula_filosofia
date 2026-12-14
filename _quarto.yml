@@ -15,6 +15,11 @@ website:
     contents:
         - href: index.qmd
           text: Home
+        - section: "Aristóteles"
+          contents:
+            - href: Arist_Poderes.qmd
+
+
         - section: "Nietzsche"
           contents:
             - href: Nietzsche_Martelo.qmd
