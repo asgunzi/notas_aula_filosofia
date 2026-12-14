@@ -15,6 +15,10 @@ website:
     contents:
         - href: index.qmd
           text: Home
+        - section: "Platão"
+          contents:
+            - href: Plato_Cratilo.qmd
+
         - section: "Aristóteles"
           contents:
             - href: Arist_Poderes.qmd
