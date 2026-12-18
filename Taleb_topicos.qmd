@@ -1,0 +1,175 @@
+---
+title: Nassim Taleb em 11 tópicos
+---
+
+
+O libanês-americano Nassim Taleb é um matemático, filósofo, economista e escritor. Certamente, uma das mentes mais poderosas da atualidade, tendo enorme influência em ideias que vão do mercado financeiro até problemas práticos do dia-a-dia.
+
+![Taleb com cisne negro, imaginado pelo Dall-E](./images/nassim-taleb-with-black-swan-painted-in-monet-style.png)
+
+Segue um breve resumo de suas ideias.
+
+
+## 1. Cisne Negro
+
+Cisnes Negros são eventos de baixa probabilidade, porém, impacto extremamente elevado. É um outlier difícil de acontecer, mas, se ocorrer, terá efeitos catastróficos.
+
+Além disso, o ser humano tende a subestimar a existência de Cisnes Negros. Uma das razões é que, por serem tão raros, alguns desses eventos nunca ocorreram na história. E, mesmo nos casos em que ocorreram, rapidamente o conhecimento humano se adapta para mostrar que o evento era previsível, não era tão aleatório assim. É o que Taleb chama de “falácia narrativa”.
+
+
+![](./images/cisnenegro.jpg)
+
+## 2. O problema do Peru
+
+Um peru é alimentado todos os dias pelo seu dono, por 1000 dias. Baseado em modelos de forecast que extrapolam o passado, ele supõe que o dia 1001 também será um dia feliz. Entretanto, o dia 1001 é Natal, e o peru vai para o forno.
+
+Os eventos extremos, por serem muito raros, usualmente não têm histórico. Modelos matemáticos, como no caso do Peru, utilizam todos os dados existentes, mas há fatores que não são capturados pelos dados históricos.
+
+Não seja o peru.
+
+![](./images/peru.png)
+
+## 3. Estratégia Barbell
+
+Por um lado, uma estratégia é a de ter opções, seguros e robustez, por outro lado devemos explorar agressivamente as oportunidades. A estratégia “barbell” remete à imagem de uma barra de pesos: ser extremamente conservador em um extremo (digamos, 90% do investimento em títulos bastante sólidos, renda fixa, ouro) e extremamente agressivo em outro extremo (digamos 10% do investimento em opções de alta volatilidade).
+
+A pior estratégia é ficar 100% no meio do caminho, nem tão conservador, nem tão agressivo: não há possibilidade de um cisne negro positivo, e também há risco de ser atingido por um cisne negro negativo.
+
+Investidores-anjo não sabem qual a startup que vai realmente dar certo, então tendem a investir um valor pequeno (para o investidor, não para a startup) em várias empresas iniciantes e acompanhar a evolução destas. O capitalismo, por permitir que centenas de milhares de empreendedores criem suas empresas, e principalmente, fracassem, permite que haja espaço para o surgimento de Apples e Microsofts, ao contrário do socialismo – em que a empresa estatal nunca fracassa porque é bancada por recursos públicos.
+
+![](./images/barbell.png)
+
+## 4. Convexidade > Conhecimento
+
+Mais vale tentar diversas vezes por tentativa e erro do que esperar dar um tiro perfeito, através de um plano de negócios estudado nos detalhes e cheio de pesquisas de mercado.
+
+Convexidade: quando estou certo, tenho lucro maior do que o prejuízo quando estou errado.
+
+Como expor-se ao risco? Através de exploração agressiva, tentativa e erro, participar de festas e conversar com desconhecidos completos, tentar algo que nunca fora feito antes. A grande maioria dessas tentativas vai dar em nada, mas um único acerto pode valer todas as tentativas.
+
+Muita coisa que parece que veio de pesquisa, veio de convexidade e tentativa e erro. 99% dos remédios são de descobertas aleatórias.
+
+Posso ser péssimo em forecast, mas se estiver num ambiente convexo, dá para ganhar mesmo estando errado.
+
+Se estiver num ambiente côncavo, o forecast tem que ser na mosca para ganhar. Exceto no caso de bancos ou setores com auxílio estatal.
+
+Bons negócios são convexos. Você deve procurar oportunidades convexas.
+
+
+![](./images/convexity.jpg)
+
+
+## 5. Antifrágil
+
+Em termos simples, “Antifrágil” é o contrário de “frágil”.
+
+Mas o contrário de “frágil” não é “robusto”? Ou “resiliente”, algo assim?
+
+Não, porque os termos “robusto” ou “resiliente” denotam algo que resiste, sem melhorar ou piorar. O Antifrágil melhora ante a estresses, dentro de um certo limite.
+
+Muita gente está utilizando antifrágil como um termo de autoajuda, e isto está errado, muito errado.
+
+Exemplo: você deve ser antifrágil, ficar mais forte a cada pancada que recebe. Sua empresa deve aprender a ser antifrágil, crescer quando todo mundo está na crise…
+
+Só que este tipo de frase vazia não representa o conceito real por trás do termo. Se o Mike Tyson vier me bater, eu não vou ficar mais forte, e sim parar no hospital…
+
+A ideia principal da antifragilidade é a exposição a riscos. Por um lado, proteger-se de riscos catastróficos, e por outro, expor-se a riscos positivos, que geram um impacto benéfico. Acima de tudo, assumir as consequências dos riscos assumidos.
+
+A antifragilidade não é uma frase de motivação. Muito pelo contrário. É um convite a abraçar o caos, a empreender, é um convite ao sacrifício de arriscar e assumir as consequências dos erros na própria pele.
+
+Exercícios físicos são estressores, que tornam o corpo mais forte, por exemplo. Ou o sistema imunológico do corpo humano.
+
+![](./images/antifragil.jpg)
+
+Outro exemplo: as pessoas, como sociedade e não como indivíduo. O indivíduo é frágil: se ele tentar empreender e fracassar, é ele que vai arcar com boletos atrasados. Já a sociedade se beneficia da fragilidade dos indivíduos, porque aqueles que conseguirem triunfar vão gerar valor para o todo continuar evoluindo.
+
+Qual a relação do problema do Cisnes Negros e Antifragilidade? Quanto maior o Cisne Negro, quanto maior o risco, mais frágil é o sistema. Já riscos menores, distribuídos, orgânicos, são bons, porque tornam a sociedade como um todo antifrágil.
+
+
+## 6. Via Negativa
+
+Não sabemos o que funciona, mas sabemos o que não funciona. Não dá para saber de antemão se algo vai funcionar ou não, mas dá para testar, e vamos saber o que não vai funcionar. O que não funciona é o que não passa no teste do tempo.
+
+Essa é a via negativa, evoluir pela subtração.
+
+“Conhecimento é subtrativo, não aditivo – subtraímos o que não funciona, o que não fazer”.
+
+## 7. A regra de prata
+
+A “regra de ouro” é algo como “faça aos outros somente o que você faria a si mesmo”. A “regra de prata” é a versão via negativa, mais robusta do que a primeira: “não faça aos outros o que você não faria a si mesmo”.
+
+Não sei o que o outro quer, mas certamente sei o que o outro não quer. Taleb aproveita para dar uma espetada no filósofo Immanuel Kant, dizendo que o seu imperativo categórico é complicadíssimo e não funciona na prática…
+
+## 8. Efeito Lindy
+
+Surgiu numa cafeteria chamada Lindy, em que o pessoal da Broadway se reunia. Eles brincavam que, se uma peça já está há um mês em cartaz, ela vai durar mais um mês. A expectativa de vida é igual ao tempo já sobrevivido. E esta é uma heurística muito boa. Trabalhos clássicos dos filósofos gregos de 2 mil anos atrás vão durar muito mais do que um livro qualquer lançado hoje.
+
+O efeito Lindy pode ser um filtro para nos protegermos dos modismos e hypes que surgem toda hora e dominam a mídia.
+
+## 9. Intelectual Idiota
+
+O que estamos vendo no mundo todo, da Índia ao Reino Unido e aos EUA, é a rebelião dos que não-tem-a-pele-no-jogo, jornalistas e semi-intelectuais que querem ditar ao resto do mundo 1) o que fazer 2) o que comer 3) como falar 4) como pensar… e 5) como votar.
+
+Esses membros da “inteligentsia” não conseguem achar um coco na ilha dos Cocos. Não são inteligentes o suficiente para definir inteligência, portanto caem em circularidades – sua principal habilidade é passar em exames escritos por outros como eles.
+
+O intelectual idiota critica outros por fazer coisas que ele não entende, sem se dar conta que é o seu próprio entendimento do mundo que é limitado. Ele acha que sabe o melhor jeito com que as pessoas devem agir. Quando os plebeus fazem algo que faz sentido para ele, é “democracia”, e quando esses ousam votar num modo que contradizem sua preferência, é “populismo”.
+
+Ele fala de “igualdade de raças” e “igualdade econômica”, mas nunca saiu para beber com alguém da minoria, como um motorista de táxi aleatório (de novo, não tem a pele no jogo de verdade). A pobreza é um conceito abstrato para ele.
+
+O intelectual idiota parece ubíquo hoje em nossas vidas, mas ainda é uma pequena minoria e é raramente visto fora de grupos especializados, think tanks, a mídia, e universidades – a grande maioria das pessoas tem um emprego de verdade e nestes não há vagas para intelectuais idiotas.
+
+O intelectual idiota entende a lógica de primeira ordem corretamente, porém não os efeitos de segunda ordem ou maior, mas acha que entende a complexidade do mundo real. Do conforto de sua casa com 2 vagas na garagem nos Estados Unidos, ele advoga pela “remoção” de Kadafi porque “ele é um ditador”, sem entender que isto traz consequências (alguém pior que ele pode assumir). De novo, sem a pele no jogo, ele não paga pelo resultado.
+
+## 10. Skin in the Game
+
+O mundo contemporâneo está ficando cada vez mais conectado, com pessoas se especializando cada vez mais e empresas cada vez maiores. Isto traz um aumento proporcional na complexidade dos sistemas, e um loop de feedback cada vez mais distante e indireto – as pessoas que tomam as decisões sentem cada vez menos os efeitos dessas decisões, o que faz com que elas não tenham a pele no jogo.
+
+As empresas cada vez maiores podem ficar grandes demais para quebrar, exigindo algum socorro governamental quando isto acontece. Na prática, ocorre a privatização dos lucros, mas a socialização dos prejuízos, uma assimetria prejudicial à sociedade como um todo.
+
+Por serem grandes demais para ir à bancarrota, essas empresas podem tomar ações temerárias, como vender títulos podres a fim de obter ganhos de curto prazo – aumentando o tamanho do evento Cisne Negro – e com isso colocando em risco todo o sistema financeiro mundial.
+
+![](./images/skingame.jpg)
+
+Taleb é dos que defendem que empresas não podem se tornar “too big to fail” – evitar a complexidade na fonte, ao invés de ter a tarefa impossível de lidar com esta. Novamente, via negativa: simplificar ao invés de complicar, diminuir ao invés de aumentar, pequeno ao invés do gigante, projetos exequíveis e falíveis passo a passo.
+
+
+## 11 – Opcionalidade
+
+Aceitar que não podemos prever o futuro implica em tomar medidas de precaução contra cisnes negros negativos: seguros, opções, planos B.
+
+Taleb, por conta de sua formação como trader, explora bastante o uso de opções. Uma opção, no mercado financeiro, é um instrumento que dá o direito, mas não a obrigação, de comprar (ou vender) uma ação, num determinado momento a um determinado preço. Este direito não é de graça, é necessário pagar uma taxa, que na linguagem dos seguros é chamada de prêmio.
+
+## Conclusões
+
+Há várias formas de encarar o mundo. Algumas mais platônicas, em que achamos que a ciência pode modelar o mundo, os algoritmos do big data e os sensores da internet das coisas vão nos dar informações melhores do que qualquer outro ser humano. Ou uma crença em alguma instituição, como o estado ou doutrinas econômicas.
+
+Outra forma de ver o mundo é assumir que não há como sabermos de tudo. Sempre haverá mais no céu e na terra do que sonha a nossa vã filosofia. É sábio nos precaver de imprevistos, através de seguros, opções e redundâncias. Ser cético, duvidar das certezas e abraçar a aleatoriedade.
+
+Para explorar oportunidades, exploração agressiva de tentativas na prática (não na teoria), heurísticas, exposição (controlada) aos riscos, em domínios escaláveis (Extremistão).
+
+Em termos de projetos, é melhor ter vários ciclos simples e rápidos de tentativa e erro no mundo real do que por um mega projeto planejado detalhe a detalhe do começo ao fim.
+
+Outra questão colocada por Taleb é que o mundo atual está cada vez mais otimizado. Empresas cada dia mais globalizadas, consolidadas mundialmente, ganhando sinergia de processos e otimizando operações. Tudo ótimo, porém, quanto maior a escala, maior o Black Swan: mais riscos mascarados dentro da complexidade destas operações, mais indireta é a relação entre o administrador da empresa e os clientes, menos “pele no jogo”.
+
+Para fechar, algumas frases de Taleb.
+
+“Se você quer diminuir a fome do mundo, não vá para uma ONG, com salários fixos, funde uma empresa. “
+
+“Vivemos em mundo que não conhecemos.”
+
+“É muito mais fácil enganar pessoas prometendo bilhões do que apenas milhões”
+
+“Vi um painel com o economista Edmundo Phelps, que obteve o Nobel por escritos que ninguém leu, teorias que ninguém aplica e aulas que ninguém entende”.
+
+“A imaginação do gênio vastamente supera seu intelecto; o intelecto do acadêmico vastamente supera a sua imaginação.
+
+“O pior estrago é causado por pessoas competentes tentando fazer o bem; as boas melhorias são feitas por incompentes que não tentar fazer o bem”.
+
+“Uma empresa tem muito a se preocupar quando o cabeça dela vem a público dizer que não há nada a se preocupar”.
+
+“O que eles chamam de risco, eu chamo de oportunidade; mas quando eles dizem oportunidade de baixo risco, eu digo armadilha de perdedor”
+
+“Felicidade: não sabemos como medir ou obter, porém sabemos como evitar tristeza”
+
+“Acham que inteligência é sobre notar o que é relevante; num mundo complexo, inteligência consiste em ignorar o que é irrelevante”.
+
