@@ -36,6 +36,13 @@ website:
             - href: Nietzsche_Veneno.qmd
             - href: Nietzsche_Quadrinhos.qmd
 
+        - section: "Taleb"
+          contents:
+            - href: Taleb_via_negativa.qmd
+            - href: Taleb_Hormese.qmd
+            - href: Taleb_skin_game.qmd
+
+
 
   navbar:
     background: dark

@@ -91,7 +91,8 @@ O grau de utilidade pode afetar a decisão.
 
 Para fechar o tópico, um livro bem interessante é de Dan Ariely, sobre desonestidade.
 
-Image result for dan ariely desonestidade
+
+![](./images/ce36f-livro-desonestidade-dan-ariely-1.webp)
 
 Em resumo, diz que todos nós somos desonestos. Alguns mais, outros menos. A grande maioria é só um pouquinho desonesta, um pouquinho suficiente para levar alguma vantagem (digamos embolsar 1 real do troco que veio errado), mas não tão grande a ponto de perturbar o sono (digamos, se veio 100 reais a mais no troco, devolvemos).
 
