@@ -28,6 +28,10 @@ website:
             - href: Maquiavel_Fim.qmd
             - href: Maquiavel_Fortuna.qmd
 
+        - section: "Schopenhauer"
+          contents:
+            - href: Schopenhauer_lastro.qmd
+
         - section: "Nietzsche"
           contents:
             - href: Nietzsche_Martelo.qmd
