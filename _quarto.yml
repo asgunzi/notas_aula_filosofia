@@ -23,6 +23,10 @@ website:
           contents:
             - href: Arist_Poderes.qmd
 
+        - section: "Maquiavel"
+          contents:
+            - href: Maquiavel_Fim.qmd
+            - href: Maquiavel_Fortuna.qmd
 
         - section: "Nietzsche"
           contents:
