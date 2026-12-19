@@ -18,6 +18,7 @@ website:
         - section: "Platão"
           contents:
             - href: Plato_Cratilo.qmd
+            - href: Plato_Eutidemo.qmd
 
         - section: "Aristóteles"
           contents:
@@ -43,10 +44,20 @@ website:
         - section: "Taleb"
           contents:
             - href: Taleb_topicos.qmd
+            - href: Taleb_barbell.qmd
             - href: Taleb_via_negativa.qmd
             - href: Taleb_Hormese.qmd
             - href: Taleb_skin_game.qmd
+            - href: Taleb_lindy.qmd
             - href: Taleb_Expert_XP.qmd
+            
+        - section: "Clóvis de Barros Filho"
+          contents:
+            - href: Clovis_inutil.qmd
+            - href: Clovis_mundo_regido.qmd
+            
+            
+            
 
 
 

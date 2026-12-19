@@ -1,0 +1,28 @@
+---
+title: A estratégia “barbell”
+---
+
+## Estratégia Barbell
+
+O que é melhor, arriscar muito, arriscar pouco, ou ter um risco médio?
+ 
+
+A maioria das pessoas intuitivamente escolhe o caminho médio. Exemplificando com finanças, trabalhar com opções na bolsa de valores é muito arriscado, gerando ganhos e perdas gigantes. Colocar na poupança é o que tem menor risco, mas gera pouco retorno. Então, as pessoas escolhem algo entre esses extremos.
+ 
+
+A estratégia barbell é o oposto desse caminho médio. Barbell é um haltere de exercícios, aquele que tem dois pesos em cada ponta e uma barra no meio. A estratégia consiste em deixar a maior parte dos recursos em algo muito conservador (digamos, 90% do investimento em títulos bastante sólidos, renda fixa, ouro), e colocar a parcela restante em algo extremamente volátil, ou seja, apostar nas pontas e evitar o caminho do meio.
+ 
+
+Este termo foi criado por Nassim Taleb (Black Swan, Antifragile). Colocar-se na parte conservadora garante que, aconteça o que acontecer, você não quebre, sobreviva a imprevistos. Colocar uma parte dos recursos na parte arriscada te expõe aos riscos positivos, se algo der certo, impulsiona tudo.
+
+ 
+
+![](./images/barbell.png)
+O lado conservador é para você não quebrar no meio do caminho. E o lado arriscado é para obter ganhos assimetricamente positivos.
+
+A pior estratégia é ficar 100% no meio do caminho, nem tão conservador, nem tão agressivo.
+
+O Taleb é assim na própria estratégia de promoção pessoal: é melhor ser muito amado por uns e odiado por outros do que ser totalmente mediano e esquecível. Por isso mesmo, o seu estilo é provocador, e vira e mexe troca twites ofensivos com outros autores…
+
+
+
