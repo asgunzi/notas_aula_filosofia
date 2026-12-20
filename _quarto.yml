@@ -7,7 +7,7 @@ project:
 
 website:
   title: Notas Aula - Filosofia
-  favicon: images/pena-infinito-favicon-final.ico
+  favicon: images/pena-infinito-azul-claro.ico
   sidebar:
     style: "floating"
     collapse-level: 1
@@ -42,6 +42,10 @@ website:
             - href: Nietzsche_Veneno.qmd
             - href: Nietzsche_Quadrinhos.qmd
 
+        - section: "Montesquieu"
+          contents:
+            - href: Montesquieu_trogloditas.qmd
+
         - section: "Filosofia Oriental"
           contents:
             - href: Oriental_carpinteiro.qmd
@@ -62,7 +66,7 @@ website:
           contents:
             - href: Clovis_inutil.qmd
             - href: Clovis_mundo_regido.qmd
-            
+            - href: Clovis_poder.qmd
             
             
 
