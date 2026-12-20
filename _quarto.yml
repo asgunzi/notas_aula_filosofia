@@ -41,6 +41,11 @@ website:
             - href: Nietzsche_Veneno.qmd
             - href: Nietzsche_Quadrinhos.qmd
 
+        - section: "Filosofia Oriental"
+          contents:
+            - href: Oriental_carpinteiro.qmd
+            - href: Oriental_solidao.qmd
+
         - section: "Taleb"
           contents:
             - href: Taleb_topicos.qmd
