@@ -7,7 +7,7 @@ project:
 
 website:
   title: Notas Aula - Filosofia
-  favicon: images/pena-infinito-azul-claro.ico
+  favicon: images/pena-infinito-favicon-final.ico
   sidebar:
     style: "floating"
     collapse-level: 1
@@ -20,6 +20,7 @@ website:
           contents:
             - href: Plato_Cratilo.qmd
             - href: Plato_Eutidemo.qmd
+            - href: Plato_Gorgias.qmd
 
         - section: "Aristóteles"
           contents:
