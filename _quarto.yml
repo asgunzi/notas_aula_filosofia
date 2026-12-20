@@ -45,6 +45,7 @@ website:
           contents:
             - href: Oriental_carpinteiro.qmd
             - href: Oriental_solidao.qmd
+            - href: Oriental_lixo_estadio.qmd
 
         - section: "Taleb"
           contents:
