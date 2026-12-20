@@ -10,6 +10,7 @@ website:
   favicon: images/pena-infinito-favicon-final.ico
   sidebar:
     style: "floating"
+    collapse-level: 1
     background: "#112240"
     foreground: "#e8f0fe"
     contents:
@@ -64,8 +65,6 @@ website:
             
             
             
-
-
 
   navbar:
     background: dark

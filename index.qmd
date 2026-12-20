@@ -5,7 +5,7 @@ title: Notas de Aula - Filosofia
 
 Seja bem vindo!
 
-Notas de aula sobre Filosofia.
+Notas de aula sobre Filosofia, organizado por gigantes intelectuais de nossa história.
 
 Tópicos:
 
@@ -13,7 +13,9 @@ Tópicos:
   - Aristóteles
   - Schopenhauer
   - Nietzsche
+  - Filosofia oriental
   - Maquiavel
   - Taleb
+  - Clóvis de Barros Filho
   
 Vou adicionando mais notas ao longo do tempo, fique ligado!
