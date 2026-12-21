@@ -30,6 +30,15 @@ website:
           contents:
             - href: Arist_Poderes.qmd
 
+        - section: "Diógenes"
+          contents:
+            - href: Diogenes_cinico.qmd
+
+        - section: "Estoicismo"
+          contents:
+            - href: Seneca_vida_feliz.qmd
+            - href: Seneca_aforismos.qmd
+
         - section: "Maquiavel"
           contents:
             - href: Maquiavel_Fim.qmd
