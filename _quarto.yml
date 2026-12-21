@@ -23,6 +23,8 @@ website:
             - href: Plato_Gorgias.qmd
             - href: Plato_Polo.qmd
             - href: Plato_Hipias_maior.qmd
+            - href: Plato_Carmides.qmd
+            
 
         - section: "Aristóteles"
           contents:
