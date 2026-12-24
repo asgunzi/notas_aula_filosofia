@@ -81,6 +81,9 @@ website:
             - href: Clovis_inutil.qmd
             - href: Clovis_mundo_regido.qmd
             - href: Clovis_poder.qmd
+        - section: "Sociólogos"
+          contents:
+            - href: Chul_Han_Sociedade_Cansaco.qmd
             
             
 

@@ -1,0 +1,97 @@
+---
+title: Conversando com Domenico de Masi
+---
+
+Algumas notas sobre o audiolivro “Conversando Sobre o Futuro”, baseado em diálogos do grande sociólogo Domenico de Masi com o jornalista Giulio Gambino.
+
+
+![](./images/domenico_masi_conversas.webp)
+
+
+
+Domenico de Masi é conhecido principalmente pelo livro “O Ócio Criativo”, em que analisa o papel do trabalho e ressalta o valor do ócio como fator importante para a criação.
+
+Eu lembro, claramente, de ter conversado com um colega de faculdade, em 1999 ou 2000. Colega: “Este livro diz que o ócio é bom”. Eu: “Como assim, o ócio é bom? Bom mesmo é sempre trabalhar e produzir algo, ao invés de estar vagabundeando”. Colega: “Se você estiver sempre ocupado, você não tem tempo de pensar e criar algo novo...” Eu: “Hum, isso é verdade!”
+
+Desde então, eu mesmo tenho sido muito mais ocioso (no sentido criativo).
+
+
+
+![](./images/ocio_criativo.webp)
+
+
+
+O livro, de conversas sobre o futuro, é delicioso.
+
+De Masi (1938 - 2023) começa o livro comentando sobre o passado na Itália. Era um mundo difícil de imaginar para quem vive nos dias de hoje.
+
+## Passado
+
+Uma expressão antiga era “quantos sinos a pessoa conhecia”, significando por quantas cidades a pessoa tinha passado. Cada cidadezinha tinha sempre um sino. E viagens não eram coisas frequentes, como hoje em dia.
+
+A família dele comia carne uma vez por semana. No resto do tempo, eram só vegetais. Hoje, por mais que o kg da carne seja caro, é extremamente mais comum comermos carne.
+
+Há diversas outras histórias fabulosas sobre o passado que nunca mais viveremos, como um avião ter turbulência assustadora por voar em altitude mais baixa, mas vamos aos tópicos seguintes.
+
+## Trabalho
+
+O trabalho, no conceito antigo dos gregos, era somente o trabalho braçal. Um trabalho intelectual, como o que os filósofos faziam, não era considerado trabalho. Ou seja, um trabalho como o meu atual, de data science, não era trabalho no sentido grego (seria eu um ocioso??).
+
+Antigamente, não havia divisão do trabalho. Uma revolução ocorrida foi o taylorismo, milênios depois dos gregos antigos, com a linha de produção e enorme ganho de eficiência. O taylorismo não se aplica ao caso da mente, do trabalho mental.
+
+![](./images/trabalho.webp)
+
+
+A sociedade industrial criou uma associação exagerada entre trabalho e dignidade. À medida que máquinas e softwares fazem mais tarefas, precisaremos trabalhar menos, criar mais. E não simplesmente produzir cada vez mais.
+
+
+
+
+
+
+Estamos num mundo cada vez mais racional, onde operam máquinas sem emoção. Estamos cada vez mais indo para um mundo unidimensional.
+
+## Era pós-industrial
+
+A sociedade pós-industrial é o momento em que o motor econômico deixa de ser apenas a produção industrial e passa a ser a produção e aplicação de informação e serviços.
+
+
+
+![](./images/engrenagem.webp)
+
+
+
+Todas as sociedades surgiram com um ideal por trás. O Sacro Império tinha a religião, a sociedade industrial tinha o liberalismo. Mas a sociedade pós-industrial não tem um ideal claro por trás.
+
+O autor comenta sobre como foram criados alguns dos ideais que nortearam a sociedade. Por exemplo, Adam Smith estabeleceu as bases da economia de mercado nos anos 1700. Marx, por sua vez, estabeleceu as bases do socialismo, um século depois. Pelos anos 1900, as bases do novo modelo liberal precisavam ser atualizadas. Isso foi feito por Von Mises, Hayek e um pequeno grupo de pensadores assim, que se reuniram e discutiram ideias por alguns anos.
+
+O capitalismo aparentemente foi o modelo econômico dominante sobre outros, mas, no final das contas, ele mesmo teve que se transformar ao longo dos anos para acompanhar reivindicações políticas e sociais. Então é mais correto dizer que o socialismo perdeu, mas o capitalismo não venceu.
+
+Nota: Até o termo “sociedade pós-industrial” parece fazer pouco sentido nos dias de hoje. O estudo do autor vale muito para os anos 2000. De lá para cá, a velocidade da mudança foi imensa, e estamos começando a viver em outra era, a da IA.
+
+## Eros e Tanatos
+
+De Masi comenta sobre a dualidade de Eros e Tanatos, reinterpretando Freud. Eros, o deus do amor, representa a criação. Tanatos, o da morte, destruição e repetição, é de onde vem o Thanos da Marvel.
+
+![](./images/thanos.webp)
+
+
+Temos de um lado o excesso de racionalismo, tecnicismo, poder material e dinheiro. Os excessos de Tanatos.
+
+Antigamente, não muito tempo atrás, não havia o suficiente para todos. Não havia problema de propósito, porque o propósito era simplesmente sobreviver. Hoje é possível produzir mais do que o necessário. Há problemas na distribuição do que foi produzido.
+
+De outro, a sociedade futura, com recursos maiores do que o necessário, liberdade e tempo para pensar, e onde há um problema de propósito.
+
+É um erro aplicar a mesma regra taylorista de divisão do trabalho em micropassos na sociedade criativa.
+
+De Masi claramente torce para a era da criatividade, embora, na prática, eu e você ainda continuemos escravos de Tanatos.
+
+## Conclusão
+
+As conversas de Domenico de Masi apontam para uma sociedade futura mais criativa, em direção ao “ócio criativo”.
+
+A tecnologia deveria fazer o que é repetitivo, mecânico, e liberar tempo humano para a atividade criativa. E a felicidade deveria ser um objetivo tanto quanto a produção.
+
+Ócio não significa preguiça; desde tempos antigos, o ócio era necessário para a criação. É o Eros em contraposição a Tanatos.
+
+O autor claramente viveu numa era pré-IA, então talvez tivesse que reescrever sobre a era pós-pós-industrial, a era contemporânea.
