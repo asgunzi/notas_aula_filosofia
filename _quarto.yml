@@ -24,7 +24,8 @@ website:
             - href: Plato_Polo.qmd
             - href: Plato_Hipias_maior.qmd
             - href: Plato_Carmides.qmd
-            
+            - herf: Plato_Hipias_menor.qmd
+            - herf: Plato_Protagoras.qmd
 
         - section: "Aristóteles"
           contents:
@@ -83,6 +84,8 @@ website:
             - href: Clovis_inutil.qmd
             - href: Clovis_mundo_regido.qmd
             - href: Clovis_poder.qmd
+            - href: Clovis_Ulisses.qmd
+            
         - section: "Sociólogos"
           contents:
             - href: Chul_Han_Sociedade_Cansaco.qmd
