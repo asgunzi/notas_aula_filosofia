@@ -29,6 +29,8 @@ website:
         - section: "Aristóteles"
           contents:
             - href: Arist_Poderes.qmd
+            - href: Arist_Ethos_Pathos.qmd
+            - href: Arist_Eudaimonia.qmd
 
         - section: "Diógenes"
           contents:
@@ -84,6 +86,7 @@ website:
         - section: "Sociólogos"
           contents:
             - href: Chul_Han_Sociedade_Cansaco.qmd
+            - href: Domenico_Masi_Conversas.qmd
             
             
 
