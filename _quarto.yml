@@ -69,6 +69,10 @@ website:
             - href: Oriental_solidao.qmd
             - href: Oriental_lixo_estadio.qmd
 
+        - section: "Camus"
+          contents:
+            - href: Camus_Estrangeiro.qmd
+            
         - section: "Taleb"
           contents:
             - href: Taleb_topicos.qmd
