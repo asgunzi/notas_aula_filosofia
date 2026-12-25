@@ -95,6 +95,9 @@ website:
           contents:
             - href: Chul_Han_Sociedade_Cansaco.qmd
             - href: Domenico_Masi_Conversas.qmd
+        - section: "Contemporâneos"
+          contents:
+            - href: Deserto_Tartaros.qmd
             
             
 
