@@ -6,7 +6,7 @@ title: Campbell e a Jornada do Heroi
 
 Desde que me conheço como gente, referências a Star Wars sempre estiveram no ar: o temível Darth Vader, a música contagiante da marcha imperial, a Força, a ordem dos Jedi, a determinada Princesa Leia, o sábio e icônico Mestre Yoda, um homem cachorro esquisito chamado Chewbacca, copiloto do ator Harrison Ford numa espécie de disco voador chamado Millennium Falcon, Jabba, o Hutt…
 
-![Star Wars](https://ideiasesquecidas.com/wp-content/uploads/2019/03/starwars.jpg)
+![Star Wars](./images/darthvader.jpeg)
 
 O que faz de Star Wars um sucesso fenomenal? Quais as diferenças para um filme qualquer de ficção científica? Qual o segredo de seu sucesso?
 
