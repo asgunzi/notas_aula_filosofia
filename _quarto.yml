@@ -98,6 +98,8 @@ website:
         - section: "Contemporâneos"
           contents:
             - href: Deserto_Tartaros.qmd
+            - href: Tainter_Colapso.qmd
+            - href: Campbell_Heroi.qmd
             
             
 

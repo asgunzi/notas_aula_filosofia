@@ -1,0 +1,192 @@
+---
+title: Campbell e a Jornada do Heroi
+---
+
+# O que faz de Star Wars um Star Wars?
+
+Desde que me conheço como gente, referências a Star Wars sempre estiveram no ar: o temível Darth Vader, a música contagiante da marcha imperial, a Força, a ordem dos Jedi, a determinada Princesa Leia, o sábio e icônico Mestre Yoda, um homem cachorro esquisito chamado Chewbacca, copiloto do ator Harrison Ford numa espécie de disco voador chamado Millennium Falcon, Jabba, o Hutt…
+
+![Star Wars](https://ideiasesquecidas.com/wp-content/uploads/2019/03/starwars.jpg)
+
+O que faz de Star Wars um sucesso fenomenal? Quais as diferenças para um filme qualquer de ficção científica? Qual o segredo de seu sucesso?
+
+Sendo uma das séries mais populares de todos os tempos, é natural que esta pergunta tenha sido feita e refeita ao longo das últimas décadas. Este artigo é um apanhado das ideias mais interessantes. E o meu interesse é na parte *screenwriting* da coisa, a fim de aperfeiçoar este talento.
+
+Antes de qualquer coisa, Star Wars não é um filme, mas sim uma tentativa deliberada de criar uma mitologia moderna.
+
+Listo aqui as duas principais explicações, sendo que a primeira demandará maior tempo:
+
+A. A jornada do herói adaptada aos tempos modernos
+
+B. Grande conhecimento cinematográfico da equipe de criação
+
+---
+
+## A. A jornada do herói adaptada aos tempos modernos
+
+George Lucas, o criador da saga, teve enorme influência do autor Joseph Campbell, com o conceito conhecido hoje como “Jornada do Herói”. George Lucas era obcecado por este trabalho, e ele mesmo admitiu que Campbell foi o seu Yoda.
+
+Campbell, um professor de literatura, estudou um grande número de histórias de mitologia ao redor do mundo. Na época em que ele escreveu o livro, teve grande influência do psicólogo Carl Jung.
+
+![](./images/heroi.jpg)
+
+Segundo a crença destes autores, havia uma espécie de padrão universal de comportamento, chamado de arquétipo. Por isso, todas as histórias da mitologia teriam alguma espécie de padrão, e foi isto que Campbell explicitou em seu livro, chamando o conceito de Monomito.
+
+De modo geral, há três fases: a partida, a iniciação e o retorno. O herói começa a jornada em casa, sai para se aventurar no mundo exterior, encontrando aliados e inimigos, superando desafios de dificuldade crescente, e depois retorna ao lar, transformado e triunfante, fechando o ciclo.
+
+![](./images/350px-heroesjourney.svg_.png)
+
+A jornada do Herói de Campbell tem 17 etapas, mas listarei apenas 11 para simplificar o conceito. Tomo como referência o primeiro filme da série, Star Wars, de 1977. Este foi rebatizado décadas depois para Episódio IV – Uma Nova Esperança.
+
+### Capítulo I: A Partida
+
+**1 – O chamado da aventura**
+
+Um garoto, Luke Skywalker, vive no planeta-deserto Tatooine. É um garoto diferente, que quer sair daquele lugar e explorar o universo, entretanto, o tio Owen precisa dele para cuidar da colheita.
+
+O chamado da aventura vem quando ele encontra o robô R2D2, que está fugindo do Império com uma mensagem:
+
+> Help me, Obi-Wan Kenobi. You are my only hope.
+
+{{< video https://www.youtube.com/watch?v=5cc_h5Ghuj4 >}}
+
+
+**2 – A recusa do chamado**
+
+Luke procura o velho Ben Kenobi, e inicialmente, ele recusa se juntar à rebelião. Ele tem obrigações para com o tio. Além disso, ele era um simples camponês, como alguém assim poderia encarar o poder do Império?
+
+O garoto fica sabendo através de Kenobi que o pai dele fora um mestre Jedi. Ao retornar à sua casa, Luke encontra o lugar em ruínas, e descobre que o Império assassinou seus tios.
+
+![](./images/uncleowendeath.jpg)
+
+**3 – O auxílio sobrenatural**
+
+O garoto aceita se tornar um Jedi, como o seu pai. Obi-Wan explica sobre a Força, entrega a ele o sabre de luz que fora de seu pai, e começa o treinamento para a próxima etapa da jornada.
+
+Nota: o lendário Mestre Yoda aparece a partir do segundo filme. No primeiro, Obi-Wan é o seu mentor.
+
+{{< video https://www.youtube.com/watch?v=hFB16GCocfw >}}
+
+**4 – A passagem pelo primeiro limiar**
+
+O primeiro teste para Luke é no espaçoporto Mos Eisley, onde Ben Kenobi recruta o auxílio de dois importantes aliados na jornada, o piloto Han Solo e o copiloto Chewbacca.
+
+No espaçoporto, há uma cena em que um hooligan com nariz de porco literalmente impede a passagem de Luke, querendo briga. Obi-Wan interfere, e eles atravessam este primeiro limiar, deixando Tatooine na icônica Millennium Falcon.
+
+![](./images/star-wars-cantina.jpg)
+
+**5 – O ventre da baleia**
+
+Os nossos heróis tinham como destino o planeta Alderaan. Mas, no momento em que eles a alcançariam, a Estrela da Morte destrói o planeta inteiro.
+
+Após uma série de eventos, os nossos heróis acabam sugados para dentro da Estrela da Morte. Campbell chamou o estágio de “ventre da baleia”, e metaforicamente, eles acabam dentro do ventre da monstruosa construção capaz de destruir um planeta.
+
+{{< video https://www.youtube.com/watch?v=7g77WN6obk4 >}}
+
+
+### Capítulo II: A Iniciação
+
+**6 – O caminho de provas**
+
+Dentro da Estrela da Morte, eles enfrentam os stormtroopers e têm seus primeiros confrontos com Darth Vader.
+
+**7 – O encontro com a deusa**
+
+Luke e amigos resgatam a Princesa Leia de Darth Vader e se preparam para fugir a bordo da Millennium Falcon.
+
+Um pouco antes da fuga, Luke presencia a morte de seu mentor, Obi-Wan Kenobi, pelas mãos de Darth Vader. Ele agora está maduro para seguir sozinho em sua jornada.
+
+{{< video https://www.youtube.com/watch?v=_nuqnyNaZr8 >}}
+
+**8 – A apoteose**
+
+Luke, Leia e Solo se juntam ao restante da rebelião, onde juntos enfrentam mais uma série de desafios. O plano é atacar o ponto fraco da Estrela da Morte, revelado no esquema arquivado no robô R2D2.
+
+{{< video https://www.youtube.com/watch?v=8kpHK4YIwY4 >}}
+
+Nenhum dos outros aliados consegue sucesso neste ataque. As baixas são muitas, com o poderoso Darth Vader barrando todas as tentativas de ataque. A Estrela da Morte prepara o disparo final, que vai destruir para sempre a base rebelde…
+
+Com o auxílio de todos os seus colegas, inclusive uma ajuda providencial de Han Solo, Luke consegue dar um único tiro certeiro no calcanhar-de-Aquiles da monstruosa construção, causando o colapso da mesma e salvando a causa rebelde da destruição total.
+
+{{< video https://www.youtube.com/watch?v=KuKqcfO31is >}}
+
+
+**9 – A bênção última**
+
+Para Campbell, esta é uma espécie de Morte e Ressurreição. O herói morre de seu mundo atual, e renasce em seu novo mundo.
+
+Este momento é quando Luke, segundos antes de seu tiro final, abandona a medição dos instrumentos de sua nave e confia plenamente na Força, lembrando dos ensinamentos de seu mentor Ben Kenobi. Somente com a Força é possível cumprir a missão.
+
+### Capítulo III: O Retorno
+
+**10 – A passagem pelo limiar do retorno**
+
+Luke retorna à base rebelde, sendo recebido pelos seus amigos com festa.
+
+Na obra de Campbell, há uma representação deste limiar, na forma de um elixir. No caso, o elixir é o próprio sucesso da missão.
+
+**11 – Senhor de dois mundos**
+
+Luke retorna como o Senhor de dois mundos, agora conhecendo a Força, sendo recebido com honrarias pela Princesa e aliados.
+
+George Lucas escreveu e reescreveu o roteiro inúmeras vezes, pensando nos detalhes, na narrativa e construção de seu filme.
+
+---
+
+## B. Grande conhecimento cinematográfico da equipe de criação
+
+O segundo grande fator do sucesso é o grande conhecimento cinematográfico da equipe de criação.
+
+A extrema imaginação na criação dos cenários e personagens. A trilha sonora espetacular – não há quem não reconheça e não se deixe contagiar pelas mesmas. Por fim, os efeitos visuais e sonoros, sempre à frente de seu tempo.
+
+Além disso, Lucas buscou uma série de fontes de inspiração.
+
+{{< video https://www.youtube.com/watch?v=iXDnFYu91vY >}}
+
+
+De Akira Kurosawa, o filme *The Hidden Fortress* é narrado por dois personagens secundários, algo como o R2D2 e C3PO japoneses. Também se inspirou nos duelos de espada, e no ator favorito dos filmes de Kurosawa, Toshiro Mifune. O capacete de Darth Vader é baseado num capacete samurai.
+
+Das cenas de Velho Oeste, como a do bar no espaçoporto.
+
+Ele se inspirou também em Flash Gordon, que também era no espaço, com naves, tinha a sua bela e forte princesa, etc.
+
+Os personagens são tão icônicos que até roubam a cena. Darth Vader é infinitamente mais memorável que Luke Skywalker. Han Solo, o anti-herói, paquerador e durão, idem. Nem se fala do Mestre Yoda, que virou sinônimo de sabedoria. Até personagens secundários com pouquíssima participação, como Boba Fett e Jabba o Hutt são cultuados pelos fãs.
+
+![](./images/boba.jpeg)
+
+Mas Star Wars é diferente de um filme sci-fi. O tom não é de um filme futurista, mas sim de uma mitologia.
+
+![](./images/jabba-the-hutt_b5a08a70.webp)
+
+Não é uma briga de robôs que pode ocorrer num futuro distante. É uma história que ocorreu há muito muito tempo atrás, numa galáxia muito distante.
+
+Não é uma briga de Skrulls x Krees num universo paralelo aleatório. É a resistência obstinada de um pequeno grupo rebelde, lutando contra o poderio imenso de um Império! É a Força versus o lado Negro da Força, algo místico, mágico, espiritual que pode estar na vida de todos nós!
+
+![](./images/opening_crawl.jpg)
+
+Tentativa deliberada de criar uma mitologia moderna Star Wars é. Muito bem-sucedido ele foi.
+
+![](./images/yoda.jpg)
+---
+
+Para escrever este post, assisti (novamente) a trilogia original, a trilogia do Anakin Skywalker e o primeiro filme da nova era, além de ler *O Herói de Mil Faces*, de Joseph Campbell. Tarefas muito divertidas, diga-se de passagem.
+
+E que a Força esteja com você!
+
+
+![](./images/51wAIzqkjQL.jpg)
+---
+
+## Links e referências
+
+- [Screenwriting 101: Mastering the Art of Story](https://www.audible.com/pd/Screenwriting-101-Mastering-the-Art-of-Story-Audiobook/B0778Q1BHY)
+- [The Film Star Wars Stole From – BBC Culture](http://www.bbc.com/culture/story/20160104-the-film-star-wars-stole-from)
+- [Flash Gordon Origins](http://www.moongadget.com/origins/flash.html)
+- [Campbell's Hero Journey: An Overview](https://www.thereversegear.com/)
+- [The Hero with a Thousand Faces – Shmoop](https://www.shmoop.com/hero-with-a-thousand-faces/summary.html)
+- [Hero's Journey – Wikipedia](https://en.wikipedia.org/wiki/Hero%27s_journey)
+- [What is the Hero's Journey?](https://screenwriting.io/)
+- [Star Wars: Why did the film make history? – HistoryExtra](https://www.historyextra.com/period/modern/star-wars-why-did-the-film-make-history/)
+- [The Hero Awakens: A Comparison of Journeys in Star Wars](http://www.thecinessential.com/zachary/2018/4/5/the-hero-awakens-a-comparison-of-journeys-in-star-wars)
+- [How Deep Did George Lucas Go with the Hero's Journey?](https://www.coffeewithkenobi.com/deep-george-lucas-go-heros-journey-star-wars-guest-blog-tomas-pueyo/)
+
